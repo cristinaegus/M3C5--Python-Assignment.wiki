@@ -42,14 +42,14 @@ Para hacer que este bucle **for-in loop** se detenga utilizaremos la sentencia**
 
 Una sentencia break dentro de un for rompe el bucle, Veamos un ejemplo con el código anterior. 
 En este caso vamos a recorrer una cadena de texto y pararemos el bucle cuando encontremos una letra t minúscula:
-word = 'Python'
+ >  `word = 'Python'`
 
-`for letter in word:`
-    `if letter == 't':`
-        `break`
-    `print(letter)`
+>  `for letter in word:`
+>     `if letter == 't':`
+>         `break`
+>     `print(letter)`
 
-*** **2.-While ****
+* **2.-While** 
 .
 Este tipo de bucle repetirá el código una y otra vez sin parar. «Mientras se cumpla la condición haz algo»
 hasta que le digas que pare.( si no le dices que pare)-->Creará un bucle infinito.
