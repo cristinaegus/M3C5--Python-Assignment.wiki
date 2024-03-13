@@ -24,7 +24,7 @@ La sintaxis para crear un condicional
 Cuando queremos hacer algo más de una vez, necesitamos recurrir a un bucle.
 Este nos permite repetir un un bucle de código.
 Existen dos tipos de bucle (loop)
-* *** * 1.-For-in **
+*** *** * 1.-For-in ****
 Este tipo de bucle se repetirá tantas veces como objetos tengas dentro de
 una lista o diccionario.
 Para el for-in-loop tienes que ser definir claramente cuando quieres que empiece y 
@@ -50,7 +50,7 @@ for letter in word:
         break
     print(letter)
 
-* **2.-While **
+*** **2.-While ****
 .
 Este tipo de bucle repetirá el código una y otra vez sin parar. «Mientras se cumpla la condición haz algo»
 hasta que le digas que pare.( si no le dices que pare)-->Creará un bucle infinito.
@@ -64,6 +64,10 @@ longitud del mismo
 
 
 ## ¿Qué es una lista por comprensión en Python?
+Con la Lista por compresión en Python podemos juntar un numero de for -in loops
+para que funcionen en una linea única y podamos generar listas a partir de estas
+líneas de código. Dentro de estas líneas únicas de código podemos incluir también 
+una condición .
 
 ## ¿Qué es un argumento en Python?
 
