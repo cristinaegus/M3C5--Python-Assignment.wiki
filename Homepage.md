@@ -24,18 +24,18 @@ La sintaxis para crear un condicional
 Cuando queremos hacer algo más de una vez, necesitamos recurrir a un bucle.
 Este nos permite repetir un un bucle de código.
 Existen dos tipos de bucle (loop)
-*** *** * 1.-For-in ****
-Este tipo de bucle se repetirá tantas veces como objetos tengas dentro de
-una lista o diccionario.
-Para el for-in-loop tienes que ser definir claramente cuando quieres que empiece y 
-cuando termina. Cuando el bucle repasa la lista de elementos y llega al final de esta 
-entonces para .
+* **1.-For-in loop**
+* Este tipo de bucle se repetirá tantas veces como objetos tengas dentro de
+* una lista o diccionario.
+* Para el for-in-loop tienes que ser definir claramente cuando quieres que empiece y 
+* cuando termina. Cuando el bucle repasa la lista de elementos y llega al final de esta 
+* entonces para .
  Un Ejemplo
-word = 'Python'
+`word = 'Python'`
 
-for letter in word:
-    if letter == 't':   
-    print(letter)
+`for letter in word:`
+    `if letter == 't':   `
+    `print(letter)`
  En este caso concreto letter va tomando cada una de las letras que existen en word,
  porque una cadena de texto está formada por elementos que son caracteres.
 
@@ -45,10 +45,10 @@ Una sentencia break dentro de un for rompe el bucle, Veamos un ejemplo con el c�
 En este caso vamos a recorrer una cadena de texto y pararemos el bucle cuando encontremos una letra t minúscula:
 word = 'Python'
 
-'''for letter in word:
-    if letter == 't':
-        break
-    print(letter)'''
+`for letter in word:`
+    `if letter == 't':`
+        `break`
+    `print(letter)`
 
 *** **2.-While ****
 .
