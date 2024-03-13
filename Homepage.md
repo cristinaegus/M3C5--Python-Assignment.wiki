@@ -45,10 +45,10 @@ Una sentencia break dentro de un for rompe el bucle, Veamos un ejemplo con el c√
 En este caso vamos a recorrer una cadena de texto y pararemos el bucle cuando encontremos una letra t min√∫scula:
 word = 'Python'
 
-for letter in word:
+'''for letter in word:
     if letter == 't':
         break
-    print(letter)
+    print(letter)'''
 
 *** **2.-While ****
 .
