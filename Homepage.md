@@ -21,6 +21,25 @@ La sintaxis para crear un condicional
 
 
 ## ¿Cuáles son los diferentes tipos de bucles en Python? ¿Por qué son útiles?
+Cuando queremos hacer algo más de una vez, necesitamos recurrir a un bucle.
+Este nos permite repetir un un bucle de código.
+Existen dos tipos de bucle (loop)
+1.-For-in 
+Este tipo de bucle se repetirá tantas veces como objetos tengas dentro de
+una lista o diccionario.
+Para el for-in-loop tienes que ser definir claramente cuando quieres que empiece y 
+cuando termina. Cuando el bucle repasa la lista de elementos y llega al final de esta 
+entonces para .
+2.-While 
+Este tipo de bucle repetirá el código una y otra vez sin parar.
+hasta que le digas que pare.( si no le dices que pare)Creará un bucle infinito.
+Este tipo de bucle a veces da problemas 
+de ejecución por que al no parar puede hacer que nuestro programa falle y no responda.
+Pero este while-loop es útil cuando quieres que tu programa vaya haciendo el bucle hasta
+que encuentre una respuesta correcta. Para utilizar este tipo de bucle es útil conocer la
+longitud del mismo
+ 
+
 
 
 ## ¿Qué es una lista por comprensión en Python?
