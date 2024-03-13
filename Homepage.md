@@ -12,14 +12,63 @@ EJEMPLO
 Se podrían utilizar para dar la entrada a un usuario en una pagina WEB.
 si se cumple la condición principal , que el ususario y su contraseña sean correctas , se produce una acción
 que es que te permite entrar en la pagina o te lleva a otra pagina para registrarte:
+```
 If user, password = Correct 
 
 si, **Yes** --> enter web page
 si , **No -**-> to Register page
+```
+La sintaxis para crear un condicional un ejemplo:
+```
+temperature = 40
 
-La sintaxis para crear un condicional
+if temperature > 35:
+    print('Aviso por alta temperatura')
 
+_Aviso por alta temperatura_
 
+```
+_añadimos una segunda condición_
+```
+else:
+    print('Parámetros normales')
+```
+Podríamos tener incluso condiciones dentro de condiciones, lo que se viene a llamar técnicamente condiciones anidadas . 
+_Un ejemplo ampliando el caso anterior:_
+```
+temperature = 28
+
+if temperature < 20:
+    if temperature < 10:
+        print('Nivel azul')
+    else:
+        print('Nivel verde')
+else:
+    if temperature < 30:
+        print('Nivel naranja')
+    else:
+        print('Nivel rojo')
+
+Nivel naranja
+```
+Python nos ofrece una mejora en la escritura de condiciones anidadas cuando aparecen consecutivamente un **else** y un **if**. 
+Podemos sustituirlos por la sentencia** elif**:
+Ejemplo de sintaxis elif:
+```
+temperature = 28
+
+if temperature < 20:
+    if temperature < 10:
+        print('Nivel azul')
+    else:
+        print('Nivel verde')
+elif temperature < 30:
+    print('Nivel naranja')
+else:
+    print('Nivel rojo')
+
+Nivel naranja
+```
 ## ¿Cuáles son los diferentes tipos de bucles en Python? ¿Por qué son útiles?
 Cuando queremos hacer algo más de una vez, necesitamos recurrir a un bucle.
 Este nos permite repetir un un bucle de código.
@@ -30,11 +79,12 @@ una lista o diccionario.
 Para el for-in-loop tienes que ser definir claramente cuando quieres que empiece y 
 cuando termina. Cuando el bucle repasa la lista de elementos y llega al final de esta  entonces para .
  Un Ejemplo
-> `word = 'Python'`
-
-> `for letter in word:`
->     `if letter == 't':   `
->     `print(letter)`
+```
+>*  `word = 'Python'`
+* >  for letter in word:
+* >     if letter == 't':   
+* >     print(letter)
+```
  En este caso concreto letter va tomando cada una de las letras que existen en word,
  porque una cadena de texto está formada por elementos que son caracteres.
 
@@ -42,13 +92,13 @@ Para hacer que este bucle **for-in loop** se detenga utilizaremos la sentencia**
 
 Una sentencia break dentro de un for rompe el bucle, Veamos un ejemplo con el código anterior. 
 En este caso vamos a recorrer una cadena de texto y pararemos el bucle cuando encontremos una letra t minúscula:
- >  ``word = 'Python'``
-
-> ` `for letter in word:``
->    ` `if letter == 't':``
->         ``break``
->     ``print(letter)``
-
+ ```
+> *  word = 'Python'
+* >   for letter in word:
+* *   if letter == 't':
+* * >         break
+* * >        print(letter) 
+```
 * **2.-While** 
 .
 Este tipo de bucle repetirá el código una y otra vez sin parar. «Mientras se cumpla la condición haz algo»
@@ -57,10 +107,14 @@ Este tipo de bucle a veces da problemas de ejecución por que al no parar puede 
 Pero este while-loop es útil cuando quieres que tu programa vaya haciendo el bucle hasta
 que encuentre una respuesta correcta. Para utilizar este tipo de bucle es útil conocer la
 longitud del mismo
+```
+* def suma (a, b, c):
+*     return a + b + c
 
+* result = suma (a, b, c)
+* print(result)`
 
-
-
+```
 
 ## ¿Qué es una lista por comprensión en Python?
 Con la Lista por compresión en Python podemos juntar un numero de for -in loops
@@ -68,9 +122,7 @@ para que funcionen en una linea única y podamos generar listas a partir de esta
 líneas de código. Dentro de estas líneas únicas de código podemos incluir también 
 una condición .
 
-Ejemplo:
-`Num_list = range(1-11)`
-`Cubed_nums = [ ]`
+
 
 
 ## ¿Qué es un argumento en Python?
