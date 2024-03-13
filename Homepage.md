@@ -68,6 +68,11 @@ para que funcionen en una linea única y podamos generar listas a partir de esta
 líneas de código. Dentro de estas líneas únicas de código podemos incluir también 
 una condición .
 
+Ejemplo:
+Num_list = range(1-11)
+Cubed_nums = [ ]
+
+
 ## ¿Qué es un argumento en Python?
 
 
