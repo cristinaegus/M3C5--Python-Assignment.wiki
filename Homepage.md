@@ -24,7 +24,7 @@ La sintaxis para crear un condicional
 Cuando queremos hacer algo más de una vez, necesitamos recurrir a un bucle.
 Este nos permite repetir un un bucle de código.
 Existen dos tipos de bucle (loop)
-*** * 1.-For-in **
+* *** * 1.-For-in **
 Este tipo de bucle se repetirá tantas veces como objetos tengas dentro de
 una lista o diccionario.
 Para el for-in-loop tienes que ser definir claramente cuando quieres que empiece y 
