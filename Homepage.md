@@ -1,22 +1,22 @@
 # Welcome to_**Welcome to the M3C5--Python-Assignment wiki!**
 
 ## ¿Qué es un condicional?
-Los condicionales en Python, son uno de los conceptos mas fundamentales para que los programas creados en este lenguaje
-sean dinámicos. Es decir que estas se puedan cambiar o modificar según las necesidades de programación.
+Los condicionales en Python, son uno de los conceptos fundamentales para que los programas creados en este lenguaje
+sean ms dinámicos. Es decir que estas se puedan cambiar o modificar según las necesidades de programación.
 Los condicionales hacen que si una de las condiciones creadas ocurren, quieres que el programa realice una 
-determinada acción, pero si ocurre otra situación diferente a la anterior quieres que realice otra acción.
+determinada acción, pero si ocurre otra situación diferente a la anterior quieres que realice otra acción distinta.
 DIFERENTES ESCENARIOS PROVOCAN DIFERENTES ACCIONES
 
 
 EJEMPLO   
 Se podrían utilizar para dar la entrada a un usuario en una pagina WEB.
-si se cumple la condición principal , que el ususario y su contraseña sean correctas , se produce una acción
-que es que te permite entrar en la pagina o te lleva a otra pagina para registrarte:
+si se cumple la condición principal, que el usuario y su contraseña sean correctas, se produce una acción
+que es que te permite entrar en la pagina o provoca otra acción que  te lleva a otra pagina para registrarte:
 ```
 If user, password = Correct 
 
 si, **Yes** --> enter web page
-si , **No -**-> to Register page
+si, **No** --> to Register page
 ```
 La sintaxis para crear un condicional un ejemplo:
 ```
@@ -52,8 +52,8 @@ else:
 Nivel naranja
 ```
 Python nos ofrece una mejora en la escritura de condiciones anidadas cuando aparecen consecutivamente un **else** y un **if**. 
-Podemos sustituirlos por la sentencia** elif**:
-Ejemplo de sintaxis elif:
+Podemos sustituirlos por la sentencia **elif**:
+Ejemplo de sintaxis **elif**:
 ```
 temperature = 28
 
@@ -80,10 +80,10 @@ Para el for-in-loop tienes que ser definir claramente cuando quieres que empiece
 cuando termina. Cuando el bucle repasa la lista de elementos y llega al final de esta  entonces para .
  Un Ejemplo
 ```
->*  `word = 'Python'`
-* >  for letter in word:
-* >     if letter == 't':   
-* >     print(letter)
+   word = 'Python'
+   for letter in word:
+     if letter == 't':   
+       print(letter)
 ```
  En este caso concreto letter va tomando cada una de las letras que existen en word,
  porque una cadena de texto está formada por elementos que son caracteres.
@@ -93,27 +93,36 @@ Para hacer que este bucle **for-in loop** se detenga utilizaremos la sentencia**
 Una sentencia break dentro de un for rompe el bucle, Veamos un ejemplo con el código anterior. 
 En este caso vamos a recorrer una cadena de texto y pararemos el bucle cuando encontremos una letra t minúscula:
  ```
-> *  word = 'Python'
-* >   for letter in word:
-* *   if letter == 't':
-* * >         break
-* * >        print(letter) 
+   word = 'Python'
+   for letter in word:
+     if letter == 't':
+       break
+       print(letter) 
 ```
 * **2.-While** 
-.
+
 Este tipo de bucle repetirá el código una y otra vez sin parar. «Mientras se cumpla la condición haz algo»
 hasta que le digas que pare.( si no le dices que pare)-->Creará un bucle infinito.
 Este tipo de bucle a veces da problemas de ejecución por que al no parar puede hacer que nuestro programa falle y no responda.
 Pero este while-loop es útil cuando quieres que tu programa vaya haciendo el bucle hasta
-que encuentre una respuesta correcta. Para utilizar este tipo de bucle es útil conocer la
-longitud del mismo
+que encuentre una respuesta correcta.
+Imaginemos que queremos escribir un programa que ayude al profesorado a introducir las notas de un examen. 
+Si la nota no está en el intervalo [0,10] mostramos un mensaje de error, en otro caso seguimos pidiendo valores:
+Un ejemplo:
 ```
-* def suma (a, b, c):
-*     return a + b + c
+while True:
+    mark = float(input('Introduzca nueva nota: '))
+    if not(0 <= mark <= 10):
+        print('Nota fuera de rango')
+        break
+    print(mark)
 
-* result = suma (a, b, c)
-* print(result)`
-
+Introduzca nueva nota: 5
+5.0
+Introduzca nueva nota: 3
+3.0
+Introduzca nueva nota: 11
+Nota fuera de rango
 ```
 
 ## ¿Qué es una lista por comprensión en Python?
