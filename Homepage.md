@@ -138,5 +138,35 @@ una condición .
 
 
 ## ¿Qué es una función Lambda en Python?
+Las expresiones lambda en Python son una forma corta de declarar funciones pequeñas y anónimas (no es necesario proporcionar un nombre para las funciones lambda). Las funciones Lambda se comportan como funciones normales declaradas con la palabra clave def.
+Es decir, es una herramienta que te permite agrupar una función, que normalmente son mas pequeñas y de forma fácil se pasan a otras funciones, de esta manera se podría tratar la función dentro de otra función como un tipo de objeto
+Las funciones Lambda son funciones anónimas que solo pueden contener una expresión.
+
+Como usar funciones lambda en Python:
+Una función lambda se usa cuando necesitas una función sencilla y de rápido acceso: por ejemplo, como argumento de una función de orden mayor como los son map o filter
+
+La sintaxis de una función lambda es **lambda args: expresión**. 
+Primero escribes la palabra clave lambda, dejas un espacio, después los argumentos que necesites separados por coma, dos puntos :  
+y por último la expresión que será el cuerpo de la función.
+
+Recuerda que no puedes darle un nombre a una función lambda, ya que estas son anónimas por definición.
+
+Una función lambda puede tener tantos argumentos como necesites, pero debe tener una sola expresión.
+Ejemplo de función sin utilizar lambda:
+```
+         def suma (a, b, c):
+   	     return a + b + c
+             result = suma (a, b, c)
+             print(result)
+```
+El mismo ejemplo, pero utilizando lambda:
+```
+         suma = lambda a,b,c: a+b+c
+         print(suma(a,b,c))
+```
+
+Usando una función lambda el código necesita menos líneas de código y es más legible.
+Las funciones lambda son una manera compacta de escribir una función si solo necesitas una expresión corta.
+
 
 ## ¿Qué es un paquete pip?
