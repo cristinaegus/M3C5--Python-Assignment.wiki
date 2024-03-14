@@ -126,15 +126,110 @@ Nota fuera de rango
 ```
 
 ## ¿Qué es una lista por comprensión en Python?
-Con la Lista por compresión en Python podemos juntar un numero de for -in loops
-para que funcionen en una linea única y podamos generar listas a partir de estas
-líneas de código. Dentro de estas líneas únicas de código podemos incluir también 
-una condición .
+
+Las listas por comprensión establecen una técnica para crear listas de forma más compacta basándose en el concepto matemático de conjuntos definidos por comprensión.
+
+Podríamos decir que su sintaxis sigue un modelo VLC (Value-Loop-Condition) tal y como se muestra en la siguiente figura
+
+![ListaCompresion](https://aprendepython.es/_images/list-comprehensions.png)
+
+Un ejemplo en el que convertimos una cadena de texto con valores numéricos en una lista con los mismos valores pero convertidos a enteros. En su versión clásica haríamos algo tal que así:
+
+```
+values = '32,45,11,87,20,48'
+
+int_values = []
+
+for value in values.split(','):
+    int_value = int(value)
+    int_values.append(int_value)
+
+
+int_values
+[32, 45, 11, 87, 20, 48]
+Ahora veamos el código utilizando una lista por comprensión:
+
+>>>
+values = '32,45,11,87,20,48'
+
+int_values = [int(value) for value in values.split(',')]
+
+int_values
+[32, 45, 11, 87, 20, 48]
+```
+Condiciones en comprensiones:
+También existe la posibilidad de incluir condiciones en las listas por comprensión.
+
+Continuando con el ejemplo anterior, supongamos que sólo queremos crear la lista con aquellos valores que empiecen por el dígito 4:
+
+```
+values = '32,45,11,87,20,48'
+
+int_values = [int(v) for v in values.split(',') if v.startswith('4')]
+
+int_values
+[45, 48]
+```
+También podemos configurar   varios bucles (for-in-loops) para que funcionen como una sola línea y realmente podemos generar una lista a partir de esas líneas de código.
+Esto se denomina anidamiento en comprensiones
+Ejemplo:
+```
+num_list =range (1, 11)
+cubed_nums = [num**3 for num in num_list]
+print (list(cubed_nums))
+
+[1, 8, 27, 64, 125, 216, 343, 512, 729, 1000]
+
+```
+Dentro de estas líneas únicas de código podemos incluir también 
+una condición.
 
 
 
 
 ## ¿Qué es un argumento en Python?
+Los argumentos por defecto son valores que se asignan a los parámetros de una función en caso de que no se proporcionen valores para ellos al llamar a la función. Esto puede ser útil para proporcionar un valor predeterminado que la función puede usar si no se proporciona un valor específico.
+Los argumentos en Python son los valores que pasamos a una función con un parámetro definido.
+Los argumentos son el núcleo de una función que se establece en un programa de código según vemos en el siguiente grafico
+
+![ImagenArgumento](https://naps.com.mx/blog/wp-content/uploads/2020/06/Funciones-en-Python.-Estructura-de-una-funci%C3%B3n.png)
+
+En Python la asignación de argumentos se realiza por posición, esto quiere decir que el primer argumento es asignado al primer parámetro, el segundo argumento al segundo parámetro y así sucesivamente. A esta asignación la conoceremos como ‘positional argument’. Y será la forma más común de llamar a una función.
+
+Cómo pasar un argumento en Python?
+Un argumento lo puedes pasar de forma posicional o como un nombre, es decir, puedes ingresar solamente el valor del argumento en el momento de imprimir o, por el contrario, utilizar un nombre que lo defina y pasar ahí el valor que corresponde al argumento que piensas imprimir.
+También tienes que ser muy explícito con el mapeo, si hay más de dos argumentos en una función deberías poner argumentos con nombre.
+Ahora, cuando quieras imprimir la función con los correspondientes argumentos, deberás ingresarlo de la manera que más prefieras, teniendo en cuenta su posición o su nombre.
+
+Un Ejemplo: 
+```
+def dos_parametros (uno, dos):
+
+print (f «el valor del parámetro uno es {uno}»)
+
+print (f «el valor del parámetro dos es {dos}»)
+
+#para ejecutarlo
+
+print()
+
+dos_parametros (1, 2)
+
+dos_parametros ( uno = 1, dos = 2)
+
+#para la primera opción
+
+>el valor del parámetro uno es 1
+
+>el valor del parámetro dos es 2
+
+#para la segunda opción
+
+>el valor del parámetro uno es 1
+
+>el valor del parámetro dos es 2
+```
+La posición es uno de los parámetros que más influyen en cómo funcionan los argumentos en Python.
 
 
 ## ¿Qué es una función Lambda en Python?
@@ -170,3 +265,44 @@ Las funciones lambda son una manera compacta de escribir una función si solo ne
 
 
 ## ¿Qué es un paquete pip?
+
+PIP es el sistema de gestión de paquetes que se utiliza para instalar y administrar las bibliotecas externas en Python.
+ Con PIP, es fácil instalar y actualizar paquetes. El sistema de gestión se asegura de que todas las dependencias se instalan correctamente y siempre mantiene todo actualizado. Además, PIP tiene una gran cantidad de paquetes disponibles, por lo que siempre puede encontrar lo que necesita.
+PIP desde Python 3.4 o superior donde viene incluido por defecto con los instaladores binarios de Python. Un entorno virtual es un entorno de Python parcialmente aislado que permite instalar paquetes para que los use una aplicación en particular, en lugar de instalarlos en todo el sistema.
+PIP Tambien llamado ’ the cheese shop’ or ‘Pypi’ es una herramienta clave en la administración de dependencias.
+
+La sintaxis de PIP es muy simple. Para instalar un paquete, simplemente use el siguiente comando:
+```
+pip install package_name
+```
+Al igual que con todo en Python, Pip tiene su documentación disponible. Algunos paquetes pueden tener requisitos específicos. En los casos en los que se encuentran requisitos específicos, Pip también los maneja. La sintaxis para instalar un paquete y sus requisitos específicos es la siguiente:
+```
+pip install package_name[package_reqs]
+```
+Por ejemplo, para instalar la biblioteca pandas y sus requisitos necesarios, escribiría lo siguiente:
+```
+pip install pandas[all]
+```
+Además de permitirnos instalar y desinstalar paquetes con facilidad, PIP también nos permite actualizarlos y administrar sus versiones
+Cuando instalas un paquete usando PIP, por defecto se instala la última versión disponible en PyPI (Python Package Index). Pero, ¿qué pasa si necesitas una versión específica de un paquete? Pip puede manejar esto también.
+
+Por ejemplo, supongamos que estamos trabajando en un proyecto que requiere la versión 2.1.1 de la librería’ requests’. Podemos instalar esta versión específica usando la siguiente línea de comando:
+```
+pip install requests==2.1.1
+```
+Una vez que PiP está instalado, podemos utilizarlo para buscar y descargar paquetes de software verificados por la comunidad de Python. Por ejemplo, si queremos instalar una biblioteca popular como NumPy, todo lo que tenemos que hacer es escribir “pip install numpy” en nuestra terminal y PIP se encargará del resto. PIP descargará e instalará NumPy, con todas sus dependencias en cuestión de minutos. NumPy una biblioteca para procesar , números , cadenas  objetos.
+Ejemplo de como instalar NumPy:
+En el terminal o Shell 
+```
+Pip install numpy
+```
+Luego en Replit escribiremos el siguiente código para poder aplicar esta biblioteca en nuestro programa
+```
+Import numpy as np
+num_range = np(16)
+array ([0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15])
+```
+el array es similar a una lista, siempre llegará al número anterior al último del tramo solicitado (16), en nuestro caso del 0 al 15 
+
+
+
