@@ -8,8 +8,8 @@ determinada acción, pero si ocurre otra situación diferente a la anterior quie
 DIFERENTES ESCENARIOS PROVOCAN DIFERENTES ACCIONES
 
 
-EJEMPLO   
-Veamos un ejemplo. El programa siguiente pregunta la edad al usuario y almacena la respuesta en la variable "edad".
+Ejemplo: 
+El programa siguiente pregunta la edad al usuario y almacena la respuesta en la variable "edad".
 Después comprueba si la edad es inferior a 18 años. Si esta comparación es cierta, el programa escribe que es menor de edad
 y si es falsa escribe que es mayor de edad. 
 Finalmente el programa siempre se despide, ya que la última instrucción está fuera de cualquier bloque y por tanto se ejecuta siempre
@@ -114,9 +114,11 @@ hasta que le digas que pare.( si no le dices que pare)-->Creará un bucle infini
 Este tipo de bucle a veces da problemas de ejecución por que al no parar puede hacer que nuestro programa falle y no responda.
 Pero este while-loop es útil cuando quieres que tu programa vaya haciendo el bucle hasta
 que encuentre una respuesta correcta.
+
+Un ejemplo:
 Imaginemos que queremos escribir un programa que ayude al profesorado a introducir las notas de un examen. 
 Si la nota no está en el intervalo [0,10] mostramos un mensaje de error, en otro caso seguimos pidiendo valores:
-Un ejemplo:
+
 ```
 while True:
     mark = float(input('Introduzca nueva nota: '))
@@ -204,7 +206,7 @@ Los argumentos son el núcleo de una función que se establece en un programa de
 
 En Python la asignación de argumentos se realiza por posición, esto quiere decir que el primer argumento es asignado al primer parámetro, el segundo argumento al segundo parámetro y así sucesivamente. A esta asignación la conoceremos como ‘positional argument’. Y será la forma más común de llamar a una función.
 
-Cómo pasar un argumento en Python?
+¿Cómo pasar un argumento en Python?
 Un argumento lo puedes pasar de forma posicional o como un nombre, es decir, puedes ingresar solamente el valor del argumento en el momento de imprimir o, por el contrario, utilizar un nombre que lo defina y pasar ahí el valor que corresponde al argumento que piensas imprimir.
 También tienes que ser muy explícito con el mapeo, si hay más de dos argumentos en una función deberías poner argumentos con nombre.
 Ahora, cuando quieras imprimir la función con los correspondientes argumentos, deberás ingresarlo de la manera que más prefieras, teniendo en cuenta su posición o su nombre.
@@ -292,7 +294,7 @@ Por ejemplo, para instalar la biblioteca pandas y sus requisitos necesarios, esc
 pip install pandas[all]
 ```
 Además de permitirnos instalar y desinstalar paquetes con facilidad, PIP también nos permite actualizarlos y administrar sus versiones
-Cuando instalas un paquete usando PIP, por defecto se instala la última versión disponible en PyPI (Python Package Index). Pero, ¿qué pasa si necesitas una versión específica de un paquete? Pip puede manejar esto también.
+Cuando instalas un paquete usando PIP, por defecto se instala la última versión disponible en PyPI (Python Package Index). Pero, ¿Qué pasa si necesitas una versión específica de un paquete? Pip puede manejar esto también.
 
 Por ejemplo, supongamos que estamos trabajando en un proyecto que requiere la versión 2.1.1 de la librería’ requests’. Podemos instalar esta versión específica usando la siguiente línea de comando:
 ```
