@@ -2,22 +2,30 @@
 
 ## ¿Qué es un condicional?
 Los condicionales en Python, son uno de los conceptos fundamentales para que los programas creados en este lenguaje
-sean ms dinámicos. Es decir que estas se puedan cambiar o modificar según las necesidades de programación.
+sean mas dinámicos. Es decir que estas se puedan cambiar o modificar según las necesidades de programación.
 Los condicionales hacen que si una de las condiciones creadas ocurren, quieres que el programa realice una 
 determinada acción, pero si ocurre otra situación diferente a la anterior quieres que realice otra acción distinta.
 DIFERENTES ESCENARIOS PROVOCAN DIFERENTES ACCIONES
 
 
 EJEMPLO   
-Se podrían utilizar para dar la entrada a un usuario en una pagina WEB.
-si se cumple la condición principal, que el usuario y su contraseña sean correctas, se produce una acción
-que es que te permite entrar en la pagina o provoca otra acción que  te lleva a otra pagina para registrarte:
+Veamos un ejemplo. El programa siguiente pregunta la edad al usuario y almacena la respuesta en la variable "edad".
+Después comprueba si la edad es inferior a 18 años. Si esta comparación es cierta, el programa escribe que es menor de edad
+y si es falsa escribe que es mayor de edad. 
+Finalmente el programa siempre se despide, ya que la última instrucción está fuera de cualquier bloque y por tanto se ejecuta siempre
 ```
-If user, password = Correct 
+edad = 17
+if edad < 18:
+    print("Es usted menor de edad.")
+else:
+    print("Es usted mayor de edad.")
+print("¡Hasta la próxima!")
 
-si, **Yes** --> enter web page
-si, **No** --> to Register page
+
+[Es usted menor de edad.
+¡Hasta la próxima!]
 ```
+
 La sintaxis para crear un condicional un ejemplo:
 ```
 temperature = 40
@@ -25,10 +33,10 @@ temperature = 40
 if temperature > 35:
     print('Aviso por alta temperatura')
 
-_Aviso por alta temperatura_
+[Aviso por alta temperatura]
 
 ```
-_añadimos una segunda condición_
+[añadimos una segunda condición]
 ```
 else:
     print('Parámetros normales')
@@ -49,7 +57,7 @@ else:
     else:
         print('Nivel rojo')
 
-Nivel naranja
+[Nivel naranja]
 ```
 Python nos ofrece una mejora en la escritura de condiciones anidadas cuando aparecen consecutivamente un **else** y un **if**. 
 Podemos sustituirlos por la sentencia **elif**:
@@ -67,7 +75,7 @@ elif temperature < 30:
 else:
     print('Nivel rojo')
 
-Nivel naranja
+[Nivel naranja]
 ```
 ## ¿Cuáles son los diferentes tipos de bucles en Python? ¿Por qué son útiles?
 Cuando queremos hacer algo más de una vez, necesitamos recurrir a un bucle.
@@ -88,7 +96,7 @@ cuando termina. Cuando el bucle repasa la lista de elementos y llega al final de
  En este caso concreto letter va tomando cada una de las letras que existen en word,
  porque una cadena de texto está formada por elementos que son caracteres.
 
-Para hacer que este bucle **for-in loop** se detenga utilizaremos la sentencia** break**
+Para hacer que este bucle **for-in loop** se detenga utilizaremos la sentencia **break**:
 
 Una sentencia break dentro de un for rompe el bucle, Veamos un ejemplo con el código anterior. 
 En este caso vamos a recorrer una cadena de texto y pararemos el bucle cuando encontremos una letra t minúscula:
